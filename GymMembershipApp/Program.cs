@@ -20,6 +20,7 @@
 
             Console.WriteLine($"\n===== GYM MEMBERSHIP CARD =====");
             Console.WriteLine($"Name: {name}");
+
             Console.WriteLine($"Age: {age}");
             Console.WriteLine($"Membership Type: {type}");
             Console.WriteLine($"Start Date: {date}");
